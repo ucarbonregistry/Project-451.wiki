@@ -1,4 +1,5 @@
 Welcome to the Project-451 wiki!
+![](https://www.ucarbonregistry.io/Registry/Generate?code=https%3A%2F%2Fwww.ucarbonregistry.io%2FRegistry%2FDetails%3Fid%3D4UYktxWi8ZSziDPfmh7NZg%253D%253D&size=2)
 
 Project Developer / Capacity of WTG / Commissioning Date
 
